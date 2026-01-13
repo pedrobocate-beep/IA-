@@ -1,0 +1,7 @@
+{
+  "name": "Copy of PG.ai",
+  "description": "A sophisticated, high-performance AI assistant platform featuring real-time streaming responses and a sleek, modern interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
